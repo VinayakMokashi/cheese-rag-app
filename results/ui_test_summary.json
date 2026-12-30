@@ -1,0 +1,123 @@
+{
+  "started": "2026-12-30 21:53:51",
+  "app": "http://localhost:3200",
+  "chroma": "http://localhost:8001",
+  "pages": {
+    "home": {
+      "title": "RAG App",
+      "links": [
+        "/",
+        "/chunkviz",
+        "/chromaui",
+        "/chat",
+        "/agent",
+        "/finetunechat"
+      ],
+      "ok": true,
+      "seconds": 3.7,
+      "problems": []
+    },
+    "chunkviz": {
+      "character_splitter": [
+        "Text Chunking",
+        "Character Splitter",
+        "Chunk Size:",
+        "Chunk Overlap:",
+        "Total Characters: 689507",
+        "Number of chunks: 862"
+      ],
+      "recursive_splitter": [
+        "Text Chunking",
+        "Recursive Character Text Splitter",
+        "Chunk Size:",
+        "Chunk Overlap:",
+        "Total Characters: 689507",
+        "Number of chunks: 896"
+      ],
+      "ok": true,
+      "seconds": 25.1,
+      "problems": []
+    },
+    "chromaui": {
+      "collections": [
+        "recursive-split-collection",
+        "char-split-collection"
+      ],
+      "rows_on_page": 20,
+      "first_row": "0e29f62f6af20762-0\t﻿The Project Gutenberg eBook of Cheese and its economical us...\t{\"author\":\"C. F. Langworthy and Caroline Louisa Hunt\",\"book\"...\t",
+      "url": "http://localhost:3200/chromaui?collection-id=76feb6d0-9169-4a5b-97ee-680b918ca9fe",
+      "page3_first_row": "0e29f62f6af20762-40\tto produce physiological disturbances. We are inclined, the...\t{\"book\":\"Cheese and its economical us",
+      "page3_pager_links": [
+        "? -> 1",
+        "? -> 1",
+        "1 -> 1",
+        "2 -> 2",
+        "3 -> 3",
+        "4 -> 4",
+        "5 -> 5",
+        "413 -> 413",
+        "? -> 2",
+        "? -> 413"
+      ],
+      "ok": true,
+      "seconds": 9.4,
+      "problems": []
+    },
+    "chat_char": {
+      "ok": true,
+      "collection": "char-split-collection",
+      "question": "How is tolminc cheese made?",
+      "answer_seconds": 6.6,
+      "references": 10,
+      "fun_fact": false,
+      "answer": "Based on the provided text, there is no information explaining how Tolminc cheese is made. While the text mentions \"Tolminc\" in the title of a fictional tale, the content of the provided chunks does not describe its production process.\n\nReferences\n10 chunks",
+      "seconds": 9.2,
+      "problems": []
+    },
+    "chat_recursive": {
+      "ok": true,
+      "collection": "recursive-split-collection",
+      "question": "How is tolminc cheese made?",
+      "answer_seconds": 3.4,
+      "references": 10,
+      "fun_fact": false,
+      "answer": "According to the provided text, Tolminc cheese is made through the following process:\n\nSour clabbered curd is cooked to the melting point.\nOnce cool, it is allowed to stand for three to four days until it is colored through.\nIt is then cooked again with the addition of salt, milk, and usually caraway.\nThe mixture is stirred until it reaches a consistency as thick as molasses and strings from a spoon.\nFinally, it is placed into pots or molds, the shape of which it retains when turned out.\nReferences\n10 chunks",
+      "seconds": 5.4,
+      "problems": []
+    },
+    "agent": {
+      "ok": true,
+      "collection": "char-split-collection",
+      "question": "Describe where cheese making is important in Pavlos's book?",
+      "answer_seconds": 7.6,
+      "references": 10,
+      "fun_fact": true,
+      "answer": "Based on the provided text from Pavlos Protopapas's book, cheese making is presented not merely as a production process, but as an activity deeply integrated into the lives and landscape of the community.\n\nThe importance of cheese making is depicted through several key elements:\n\nConnection to Heritage and Craftsmanship: The text notes that cheese represents \"heritage, craftsmanship, [and] the taste of a landscape.\"\nIntegration into Daily Life: Cheese is tied to the daily realities of those who make it, such as Anja, who wakes before dawn, and her grandfather, whose work is influenced by the changing weather and the passage of years. It is an \"ordinary detail\" that belongs to their lives.\nTechnical Detail and Care: The process involves complex decisions, significant physical effort, and meticulous care—from the handling of curds to the careful maintenance and monitoring of wheels in the aging room. The text highlights that it requires more strength and care than its repetitive nature might suggest.\nCulinary and Social Importance: Cheese serves as a central element of meals and social interaction, appearing in various forms (sliced, grated, or paired with fruit) and fostering conversation.\n\nThe book captures this importance by moving beyond simple recipes to focus on the human effort, the specific sensory details of the craft, and the way the final product reflects the environment and history of the cheesemakers.\n\nPavlos' fun fact: Salt helps control moisture and rind formation during cheesemaking.\n\nReferences\n10 chunks",
+      "seconds": 9.8,
+      "problems": []
+    },
+    "finetune": {
+      "ok": true,
+      "collection": "char-split-collection",
+      "question": "How is tolminc cheese made?",
+      "answer_seconds": 9.6,
+      "references": 10,
+      "fun_fact": false,
+      "answer": "I have reviewed the text chunks provided, and unfortunately, they do not contain information regarding how Tolminc cheese is made. While the text mentions \"Tolminc\" in the title of a fictional tale, the body of the provided text focuses on other types of cheeses such as Sir Mastny, Teleme, and Domiati. Therefore, I do not have enough information to answer your question.\n\nReferences\n10 chunks",
+      "seconds": 11.7,
+      "problems": []
+    },
+    "finetune_recursive": {
+      "ok": true,
+      "collection": "recursive-split-collection",
+      "question": "How is tolminc cheese made?",
+      "answer_seconds": 6.0,
+      "references": 10,
+      "fun_fact": false,
+      "answer": "Based on the provided text, the method for making Tolminc is described as follows:\n\nIt is made by cooking sour clabbered curd to the melting point. Once cool, it is allowed to stand for three or four days until it is colored throughout. It is then cooked again with salt, milk, and usually caraway. During this process, it is stirred until it reaches the consistency of molasses and strings from a spoon. Finally, it is placed into pots or molds, the shape of which it retains when turned.\n\nReferences\n10 chunks",
+      "seconds": 8.1,
+      "problems": []
+    }
+  },
+  "finished": "2026-12-30 21:55:17"
+}

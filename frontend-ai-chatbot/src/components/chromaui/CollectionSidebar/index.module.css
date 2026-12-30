@@ -1,0 +1,26 @@
+/* Plain CSS: this project doesn't use postcss-preset-mantine, so rem()/light-dark() aren't available */
+.navbar {
+  width: 280px;
+  flex-shrink: 0;
+  padding: var(--mantine-spacing-md);
+  display: flex;
+  flex-direction: column;
+  background: #f9fafb;
+  border-right: 1px solid var(--mantine-color-gray-3);
+}
+
+.navbarMain {
+  flex: 1;
+}
+
+.header {
+  padding-bottom: var(--mantine-spacing-sm);
+  margin-bottom: var(--mantine-spacing-sm);
+  border-bottom: 1px solid var(--mantine-color-gray-3);
+}
+
+.footer {
+  padding-top: var(--mantine-spacing-md);
+  margin-top: var(--mantine-spacing-md);
+  border-top: 1px solid var(--mantine-color-gray-3);
+}

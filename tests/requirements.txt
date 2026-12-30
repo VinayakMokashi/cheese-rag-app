@@ -1,0 +1,2 @@
+# For tests/ui_test.py (the version used for the run in README.md, Running notes)
+playwright==1.66.1

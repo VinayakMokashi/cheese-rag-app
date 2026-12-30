@@ -1,0 +1,11 @@
+# misc
+.DS_Store
+__pycache__
+
+# llm-rag
+/llm-rag/docker-volumes
+/llm-rag/outputs
+
+# CHANGED: the browser test's output, and a local Compose override (see llm-rag/README.md, Running notes)
+/tests/out
+/llm-rag/docker-compose.override.yml
